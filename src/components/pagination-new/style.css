@@ -1,0 +1,39 @@
+.post-container {
+  width: 550px;
+  height: 120px;
+  display: flex;
+  justify-content: space-evenly;
+  margin: 0 auto; /* Centers the post-container */
+}
+
+img {
+  height: 110px;
+  width: 100px;
+}
+
+.container {
+  margin: 50px;
+  display: flex;
+  justify-content: center; /* Centers the post-container within the container */
+  flex-direction: column; /* Ensures that the children are stacked vertically */
+  align-items: center; /* Centers child elements like text in the container */
+}
+.pagination-container {
+  width: 550px;
+  display: flex;
+  justify-content: space-evenly;
+  margin: 0 auto;
+}
+
+.page-btn {
+  background-color: black;
+  padding: 16px;
+  color: white;
+  border-radius: 10px;
+}
+
+.active {
+  color: black;
+  background-color: white;
+  border: 1px solid black;
+}

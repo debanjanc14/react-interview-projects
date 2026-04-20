@@ -1,0 +1,75 @@
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 25px;
+}
+
+.pagination-btn {
+  padding: 10px;
+  margin: 0px 5px;
+  background-color: #a3e0a5;
+  color: #000000;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  outline: none;
+}
+
+.pagination-btn.active {
+  background-color: #348d37;
+  color: #fff;
+}
+
+.pagination-btn:disabled {
+  background-color: #ddd;
+  cursor: not-allowed;
+  color: #000;
+}
+
+.list-items {
+  list-style: none;
+  display: grid;
+  gap: 15px;
+  max-width: 500px;
+  padding: 0;
+  margin: 20px auto;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.list-items li {
+  padding: 20px;
+  background-color: #762cc0;
+  color: #fff;
+  font-weight: bolder;
+  font-size: 15px;
+}
+
+/* Base style for the input field */
+input[type="text"] {
+  width: 300px;
+  padding: 8px;
+  font-size: 16px;
+  border: 2px solid #762cc0; /* Default border color */
+  border-radius: 5px;
+  outline: none; /* Removes the default outline */
+  transition: border-color 0.3s ease-in-out, box-shadow 0.3s ease-in-out; /* Smooth transition for border and shadow */
+}
+
+/* Change the focus style */
+input[type="text"]:focus {
+  border-color: #762cc0; /* Change the border color on focus */
+  box-shadow: 0 0 5px rgba(111, 0, 255, 0.5); /* Add a subtle shadow on focus */
+}
+
+/* Adding a unique background and text color */
+input[type="text"] {
+  background-color: #f9f9f9; /* Light grey background */
+  color: #333; /* Dark text color */
+}
+
+/* Placeholder text styling */
+input[type="text"]::placeholder {
+  color: #888; /* Slightly lighter text for the placeholder */
+  font-style: italic; /* Italic placeholder text */
+}
